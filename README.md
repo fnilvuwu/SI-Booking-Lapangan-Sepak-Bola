@@ -1,68 +1,185 @@
-## Instalasi & Setup Project
+<div align="center">
 
-Ikuti langkah-langkah mudah ini untuk menjalankan proyek secara lokal:
+# ⚽ Mitra Sampangan Sport Center
 
-1.  **Clone Repositori**
+**Sistem Informasi Booking Lapangan Sepak Bola Online**
 
-    Pertama, clone repository ini ke mesin lokal Anda:
+Platform penyewaan lapangan sepak bola yang memudahkan Anda melakukan booking secara online dengan cepat, mudah, dan aman.
 
-    ```bash
-    git clone [https://github.com/Ilhammp26/Mitra-Sampangan.git]
-    ```
+[![Laravel](https://img.shields.io/badge/Laravel-11-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
+[![Livewire](https://img.shields.io/badge/Livewire-3-4E56A6?style=for-the-badge&logo=livewire&logoColor=white)](https://livewire.laravel.com)
+[![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net)
+[![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://mysql.com)
 
-2.  **Instal Dependensi**
+</div>
 
-    Masuk ke folder proyek yang telah Anda clone dan instal dependensi PHP dengan Composer:
-    
-    ```bash
-    composer install
-    ```
+---
 
-3.  **Siapkan Konfigurasi:**
+## 📋 Daftar Isi
 
-    Salin file `.env.example` menjadi `.env` dan buat key aplikasi:
+- [Tentang Proyek](#-tentang-proyek)
+- [Fitur Utama](#-fitur-utama)
+- [Tampilan Aplikasi](#-tampilan-aplikasi)
+- [Teknologi](#-teknologi)
+- [Instalasi & Setup](#-instalasi--setup)
+- [Akun Default](#-akun-default)
 
-    ```bash
-    cp .env.example .env
-    php artisan key:generate
-    ```
+---
 
-    **Penting:** Edit file `.env` dan atur detail koneksi database Anda (`DB_DATABASE`, `DB_USERNAME`, `DB_PASSWORD`). Pastikan database yang Anda tentukan sudah dibuat di MySQL.
+## 🏟️ Tentang Proyek
 
-5.  **Migrasi Database dan Seed Data:**
+**Mitra Sampangan Sport Center** adalah sistem informasi booking lapangan sepak bola berbasis web yang memungkinkan pelanggan untuk melihat jadwal, memesan lapangan, dan melakukan pembayaran secara online — semua dalam satu platform. Admin dapat mengelola pesanan, memverifikasi pembayaran, dan menghasilkan laporan transaksi secara real-time.
 
-    Jalankan perintah berikut untuk menyiapkan struktur tabel di database dan mengisi data awal:
-    
-    ```bash
-    php artisan migrate:fresh --seed
-    ```
+---
 
-    Perintah ini akan menghapus semua tabel yang ada, melakukan migrasi ulang, dan mengisi data awal yang telah dikonfigurasi.
+## ✨ Fitur Utama
 
-6.  **Optimalkan Aplikasi:**
+### 👤 Untuk Pelanggan
+- **Cek Jadwal Real-Time** — Kalender interaktif dengan tampilan Month / Week / Day / List
+- **Booking Online** — Pilih tanggal, sesi jam, dan selesaikan dalam hitungan menit
+- **Pembayaran via Transfer Bank** — Upload bukti transfer langsung di platform
+- **Riwayat Pesanan** — Pantau status semua pesanan lengkap dengan invoice
+- **Invoice Digital** — Cetak invoice resmi setiap transaksi yang lunas
 
-    Setelah migrasi dan seeding selesai, jalankan perintah berikut untuk mengoptimalkan aplikasi Laravel:
+### 🛡️ Untuk Admin
+- **Dashboard Ringkasan** — Statistik booking berhasil, batal, dan pendapatan
+- **Manajemen Pesanan** — Filter & verifikasi pembayaran dengan bukti foto
+- **Manajemen Pengguna** — Kelola data admin dan pelanggan
+- **Laporan Transaksi** — Filter berdasarkan tanggal dan status
+- **Laporan Pendapatan** — Rekap bulanan dengan detail transaksi & cetak PDF
+- **Manajemen Lapangan** — Atur info, harga, dan jam operasional lapangan
 
-    ```bash
-    php artisan optimize
-    ```
+---
 
-    Perintah ini akan membersihkan dan mempercepat berbagai cache yang digunakan oleh Laravel, termasuk cache konfigurasi, rute, dan view.
+## 📸 Tampilan Aplikasi
 
-7.  **Buat Storage Link:**
+### Landing Page & Autentikasi
 
-    Jalankan perintah berikut untuk membuat symbolic link ke folder `public/storage`:
+| Halaman Utama | Login | Register |
+|:---:|:---:|:---:|
+| ![Home](sample/sample-17.png) | ![Login](sample/sample-13.png) | ![Register](sample/sample-16.png) |
 
-    ```bash
-    php artisan storage:link
-    ```
+### Halaman Publik
 
-8.  **Jalankan Aplikasi Laravel:**
+| Jadwal (Guest) | Detail Booking | Kontak & FAQ |
+|:---:|:---:|:---:|
+| ![Jadwal Guest](sample/sample-9.png) | ![Jadwal Booking](sample/sample-10.png) | ![FAQ](sample/sample-4.png) |
 
-    Setelah frontend siap, jalankan aplikasi Laravel dengan perintah artisan:
+### Panel Pelanggan
 
-    ```bash
-    php artisan serve
-    ```
-    
-    Aplikasi Laravel Anda sekarang berjalan di `http://127.0.0.1:8000` dan frontend di `http://localhost:3000`.
+| Kalender Jadwal | Riwayat Pesanan | Instruksi Pembayaran |
+|:---:|:---:|:---:|
+| ![Jadwal User](sample/sample-2.png) | ![Pesanan](sample/sample-3.png) | ![Pembayaran](sample/sample-8.png) |
+
+| Invoice | Pengaturan Profil |
+|:---:|:---:|
+| ![Invoice](sample/sample-7.png) | ![Profil](sample/sample-1.png) |
+
+### Panel Admin
+
+| Dashboard | Manajemen Pesanan | Verifikasi Pembayaran |
+|:---:|:---:|:---:|
+| ![Dashboard](sample/sample-6.png) | ![Pesanan Admin](sample/sample-14.png) | ![Bukti Bayar](sample/sample-14.png) |
+
+| Laporan Transaksi | Laporan Pendapatan | Detail Lapangan |
+|:---:|:---:|:---:|
+| ![Transaksi](sample/sample-15.png) | ![Pendapatan](sample/sample-11.png) | ![Lapangan](sample/sample-12.png) |
+
+---
+
+## 🛠️ Teknologi
+
+| Layer | Teknologi |
+|---|---|
+| Backend Framework | Laravel 11 |
+| Frontend Reactive | Livewire 3 |
+| Database | MySQL 8 |
+| Authentication | Laravel Auth |
+| Templating | Blade |
+| Styling | Bootstrap 4 + Custom CSS |
+| Calendar UI | FullCalendar.js |
+| Build Tool | Vite |
+
+---
+
+## 🚀 Instalasi & Setup
+
+Ikuti langkah-langkah berikut untuk menjalankan proyek secara lokal:
+
+### 1. Clone Repositori
+
+```bash
+git clone https://github.com/fnilvuwu/SI-Booking-Lapangan-Sepak-Bola.git
+cd SI-Booking-Lapangan-Sepak-Bola
+```
+
+### 2. Instal Dependensi
+
+```bash
+composer install
+npm install
+```
+
+### 3. Konfigurasi Environment
+
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+
+Buka file `.env` dan sesuaikan konfigurasi database:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=mitra_sampangan
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+### 4. Migrasi & Seed Database
+
+```bash
+php artisan migrate:fresh --seed
+```
+
+### 5. Buat Storage Link
+
+```bash
+php artisan storage:link
+```
+
+### 6. Build Frontend
+
+```bash
+npm run build
+```
+
+### 7. Optimalkan & Jalankan
+
+```bash
+php artisan optimize
+php artisan serve
+```
+
+Aplikasi berjalan di **`http://127.0.0.1:8000`** 🎉
+
+---
+
+## 🔑 Akun Default
+
+Setelah menjalankan seeder, gunakan akun berikut untuk login:
+
+| Role | Email | Password |
+|---|---|---|
+| **Admin** | `admin@mitra.com` | `password` |
+| **Pelanggan** | `user@mitra.com` | `password` |
+
+---
+
+<div align="center">
+
+© 2026 Mitra Sampangan Sport Center. All rights reserved.
+
+</div>
