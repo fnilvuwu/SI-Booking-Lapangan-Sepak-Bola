@@ -57,33 +57,33 @@ Platform penyewaan lapangan sepak bola yang memudahkan Anda melakukan booking se
 
 | Halaman Utama | Login | Register |
 |:---:|:---:|:---:|
-| ![Home](sample/sample-17.png) | ![Login](sample/sample-13.png) | ![Register](sample/sample-16.png) |
+| ![Home](sample/home-page.png) | ![Login](sample/login.png) | ![Register](sample/register-mitra.png) |
 
 ### Halaman Publik
 
-| Jadwal (Guest) | Detail Booking | Kontak & FAQ |
-|:---:|:---:|:---:|
-| ![Jadwal Guest](sample/sample-9.png) | ![Jadwal Booking](sample/sample-10.png) | ![FAQ](sample/sample-4.png) |
+| Jadwal (Guest) | Kontak & FAQ |
+|:---:|:---:|
+| ![Jadwal Guest](sample/landing-page.png) | ![FAQ](sample/home-contact.png) |
 
 ### Panel Pelanggan
 
 | Kalender Jadwal | Riwayat Pesanan | Instruksi Pembayaran |
 |:---:|:---:|:---:|
-| ![Jadwal User](sample/sample-2.png) | ![Pesanan](sample/sample-3.png) | ![Pembayaran](sample/sample-8.png) |
+| ![Jadwal User](sample/user-dashboard.png) | ![Pesanan](sample/user-order-history.png) | ![Pembayaran](sample/user-payment.png) |
 
 | Invoice | Pengaturan Profil |
 |:---:|:---:|
-| ![Invoice](sample/sample-7.png) | ![Profil](sample/sample-1.png) |
+| ![Invoice](sample/user-invoice.png) | ![Profil](sample/edit-profile.png) |
 
 ### Panel Admin
 
 | Dashboard | Manajemen Pesanan | Verifikasi Pembayaran |
 |:---:|:---:|:---:|
-| ![Dashboard](sample/sample-6.png) | ![Pesanan Admin](sample/sample-14.png) | ![Bukti Bayar](sample/sample-14.png) |
+| ![Dashboard](sample/admin-dashboard.png) | ![Pesanan Admin](sample/transaction-history.png) | ![Bukti Bayar](sample/transaction-history.png) |
 
 | Laporan Transaksi | Laporan Pendapatan | Detail Lapangan |
 |:---:|:---:|:---:|
-| ![Transaksi](sample/sample-15.png) | ![Pendapatan](sample/sample-11.png) | ![Lapangan](sample/sample-12.png) |
+| ![Transaksi](sample/transaction-report.png) | ![Pendapatan](sample/earning-report.png) | ![Lapangan](sample/edit-field.png) |
 
 ---
 
